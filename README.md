@@ -1,2 +1,2 @@
-# baby-shower-manuel-2
-Invitación digital Baby Shower Manuel
+# Baby Shower Manuel
+Sube estos archivos a la raíz del repositorio de GitHub Pages.
