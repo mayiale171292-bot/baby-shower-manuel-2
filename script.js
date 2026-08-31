@@ -1,0 +1,1 @@
+const d=new Date('2026-10-10T18:00:00');const e=document.getElementById('count');setInterval(()=>{let t=d-new Date();if(t<0){e.textContent='¡El evento ha comenzado!';return;}let days=Math.floor(t/86400000),h=Math.floor(t%86400000/3600000),m=Math.floor(t%3600000/60000),s=Math.floor(t%60000/1000);e.textContent=`Cuenta regresiva: ${days}d ${h}h ${m}m ${s}s`;},1000);
